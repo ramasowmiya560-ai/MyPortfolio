@@ -1,286 +1,410 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rama Sowmiya | Java Backend & Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Rama Sowmiya, a Java Backend and Full Stack Developer focused on Spring Boot, REST APIs, React, PostgreSQL and modern web development.">
 
-    <title>Rama Sowmiya | Portfolio</title>
+  <meta property="og:title" content="Rama Sowmiya | Java Backend & Full Stack Developer">
+  <meta property="og:description" content="Portfolio of Rama Sowmiya, a Java Backend and Full Stack Developer focused on Spring Boot, REST APIs, React, PostgreSQL and modern web development.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/profile.jpg">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap"
-        rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
-        <link rel="stylesheet" href="./css/contact.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-        
-
-    <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
 
-    <header>
-        <nav class="navbar">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-            <div class="logo">
-                RamaSowmiya
-            </div>
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Rama<span>Sowmiya</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
 
-        </nav>
-    </header>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main id="main">
+
+    <!-- HERO -->
     <section id="home" class="hero">
+      <div class="hero-code-layer" aria-hidden="true">
+        <pre>public class BackendService {
 
+    @Autowired
+    private UserRepository repo;
+
+    @GetMapping("/api/users")
+    public ResponseEntity&lt;List&lt;User&gt;&gt; getAll() {
+        return ResponseEntity.ok(repo.findAll());
+    }
+
+    @Transactional
+    public void save(User user) {
+        repo.save(user);
+    }
+}
+
+SELECT * FROM orders
+WHERE status = 'PENDING'
+ORDER BY created_at DESC;</pre>
+      </div>
+
+      <div class="hero-inner">
         <div class="hero-content">
+          <p class="eyebrow-line"><span></span>Available for opportunities</p>
+          <h1>Hi, I'm Rama Sowmiya.</h1>
+          <h2>Java Backend Developer&ensp;|&ensp;Full Stack Developer</h2>
+          <p class="hero-text">
+            Electronics and Communication Engineering graduate focused on building reliable
+            backend services and data-driven applications using Java, Spring Boot, REST APIs
+            and SQL databases.
+          </p>
 
-            <h1>Hi, I'm Rama Sowmiya</h1>
-
-            <h2>Java Full Stack Developer</h2>
-
-            <p>
-                A Java Full Stack Developer passionate about building responsive web
-                applications and solving real-world problems using Java, SQL,
-                HTML, CSS and JavaScript.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    View Projects
-                </a>
-
-                <a href="#contact" class="contact-btn">
-                    Contact Me
-                </a>
-
-            </div>
-
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://github.com/ramasowmiya560-ai" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
         </div>
 
         <div class="hero-image">
-
-    <div class="image-container">
-
-        <div class="ring"></div>
-
-        <img src="./assets/profile.jpg"
-            alt="Profile">
-
-    </div>
-
-</div>
-
+          <div class="image-frame">
+            <img src="./.profile.jpg" alt="Portrait of Rama Sowmiya">
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>About</h2>
+      </div>
 
-<!-- example project card -->
-    <div class="project-card">
-
-    <h3>Oak Java Learning Platform</h3>
-
-    <p>
-        An interactive Java learning platform covering
-        Java fundamentals through project-based learning.
-    </p>
-
-    <div class="tech-stack">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-    </div>
-
-    <a href="YOUR_GITHUB_LINK"
-       target="_blank"
-       class="project-link">
-
-       View Code →
-    </a>
-
-</div>
-
-
-
-
-
-
-<!-- project section -->
-<section id="projects" class="projects hidden">
-
-    <div class="section-title">
-
-        <h2>Featured Projects</h2>
-
-    </div>
-
-    <div class="project-grid">
-
-        <div class="project-card">
-
-            <h3>Oak Java Learning Platform</h3>
-
-            <p>
-                Interactive Java learning website designed to
-                help beginners learn Java concepts through
-                structured chapters and practical examples.
-            </p>
-
-            <a href="https://github.com/RamaSowmiya/OAK-java---fundamentals"
-               target="_blank"
-               class="project-link">
-
-                View Project →
-
-            </a>
-
-        </div>
-
-        <div class="project-card">
-
-            <h3>Expense Tracker</h3>
-
-            <p>
-                Java-based application to manage income and
-                expenses using CRUD operations and OOP concepts.
-            </p>
-
-            <a href="https://github.com/ramasowmiya560-ai/Expense_Tracker"
-               target="_blank"
-               class="project-link">
-
-                View Project →
-
-            </a>
-
-        </div>
-
-        <div class="project-card">
-
-            <h3>Coffee Website</h3>
-
-            <p>
-                Modern responsive coffee shop website built
-                using HTML, CSS and JavaScript.
-            </p>
-
-            <a href="https://github.com/ramasowmiya560-ai/Coffee-E-commerce--UI-UX"
-               target="_blank"
-               class="project-link">
-
-                View Project →
-
-            </a>
-
-        </div>
-
-        <div class="project-card">
-
-            <h3>Student Result Management</h3>
-
-            <p>
-                Upcoming Java and MySQL project for managing
-                student records and result processing.
-            </p>
-
-            <a href="#"
-                class="project-link">
-
-                Loading...
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-
-<!-- about section -->
- <section class="about hidden">
-
-    <div class="section-title">
-        <h2>About Me</h2>
-    </div>
-
-    <div class="about-content">
-
+      <div class="about-content">
         <p>
-            I am an aspiring Java Full Stack Developer with a
-            strong interest in building responsive web applications
-            and solving real-world problems.
-
-            I have experience working with HTML, CSS, JavaScript,
-            Java and SQL. I enjoy creating user-friendly interfaces
-            while continuously improving my backend and database skills.
-
-            My goal is to build scalable applications and contribute
-            to meaningful software projects.
+          I'm an Electronics and Communication Engineering graduate transitioning into software
+          development, with hands-on practice in <b>Java, Spring Boot, Spring Data JPA and REST API
+          design, backed </b>by a working knowledge of relational databases and full-stack project
+          structure.
         </p>
+        <p>
+          My project work spans layered backend architecture &mdash; <b>validation, exception
+          handling, DTOs and MapStruct</b> &mdash; alongside frontend interfaces built with <b>React
+          and modern JavaScript</b>. I'm also exploring <b>AI-integrated application development </b>as a
+          natural next step for the kind of backend services I want to build.
+        </p>
+      </div>
+    </section>
 
-    </div>
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Technical Skills</h2>
+      </div>
 
-</section>
-
-
-<section id="contact" class="contact">
-
-    <div class="section-title">
-        <h2>Contact Me</h2>
-    </div>
-
-    <div class="contact-container">
-
-        <div class="contact-card">
-
-            <h3>Email</h3>
-
-        <a href="mailto:ramasowmiya560@gmail.com"
-class="contact-link">
-ramasowmiya560@gmail.com
-</a>
-
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <div class="chip-row">
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Spring Data JPA</span>
+            <span class="chip">Hibernate / ORM</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">CRUD</span>
+            <span class="chip">JSON</span>
+            <span class="chip">HTTP Methods</span>
+            <span class="chip">Validation</span>
+            <span class="chip">Exception Handling</span>
+          </div>
         </div>
 
-        <div class="contact-card">
-
-            <h3>GitHub</h3>
-
-            <a href="https://github.com/ramasowmiya560-ai"
-               target="_blank">
-
-                Visit Profile
-
-            </a>
-
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <div class="chip-row">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">React</span>
+            <span class="chip">Bootstrap</span>
+            <span class="chip">PHP</span>
+            <span class="chip">Responsive Web Design</span>
+            <span class="chip">Fetch API</span>
+          </div>
         </div>
 
-        <div class="contact-card">
-
-            <h3>LinkedIn</h3>
-
-            <a href="                                                          
-
-https://www.linkedin.com/in/ramasowmiya-p-5539a2335  "
-               target="_blank">
-
-                Connect With Me
-
-            </a>
-
+        <div class="skill-card">
+          <h3>Database</h3>
+          <div class="chip-row">
+            <span class="chip">SQL</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Database Design</span>
+            <span class="chip">Normalization</span>
+            <span class="chip">Joins</span>
+            <span class="chip">Indexes</span>
+            <span class="chip">Foreign Keys</span>
+            <span class="chip">Transactions</span>
+          </div>
         </div>
 
-    </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="chip-row">
+            <span class="chip">Java</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">React</span>
+          </div>
+        </div>
 
-</section>
+        <div class="skill-card">
+          <h3>DSA &amp; CS Fundamentals</h3>
+          <div class="chip-row">
+            <span class="chip">OOP</span>
+            <span class="chip">Collections Framework</span>
+            <span class="chip">Arrays</span>
+            <span class="chip">Strings</span>
+            <span class="chip">HashMap</span>
+            <span class="chip">HashSet</span>
+            <span class="chip">Linked List</span>
+            <span class="chip">Queue</span>
+            <span class="chip">Stack</span>
+            <span class="chip chip-practicing">Trees (Basic) <em>Practicing</em></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Tools &amp; Deployment</h3>
+          <div class="chip-row">
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Postman</span>
+            <span class="chip">IntelliJ IDEA</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">MySQL Workbench</span>
+            <span class="chip">Maven</span>
+            <span class="chip">WordPress</span>
+            <span class="chip">Render</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card project-card-featured">
+          <div class="project-card-top">
+            <h3>Task Management System</h3>
+            <span class="status status-live">Live</span>
+          </div>
+          <p>
+            A full-stack task management application built as a technical assessment, with task
+            creation, viewing, updating and deletion, validation, theme support and a clean
+            separation between frontend and backend, persisted in PostgreSQL.
+          </p>
+          <div class="tech-stack">
+            <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span>
+            <span>NestJS</span><span>TypeORM</span><span>PostgreSQL</span><span>REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://task-managenment-frontend.onrender.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Live Project</a>
+            <a href="https://github.com/ramasowmiya560-ai/Task-Management-System" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <h3>Fruit Vendor Management System</h3>
+            <span class="status status-pending">Deployment Coming Soon</span>
+          </div>
+          <p>
+            A vendor management application handling inventory, orders and an analytics
+            dashboard, with JWT-based authentication and full CRUD operations across a Spring
+            Boot REST API.
+          </p>
+          <div class="tech-stack">
+            <span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span>
+            <span>PostgreSQL</span><span>REST API</span><span>React</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ramasowmiya560-ai/Fruit-Vendor" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <h3>Expense Tracker</h3>
+            <span class="status status-pending">Deployment Coming Soon</span>
+          </div>
+          <p>
+            A backend REST API for tracking income and expenses, with complete CRUD operations,
+            layered architecture, basic authentication and centralized exception handling.
+          </p>
+          <div class="tech-stack">
+            <span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span>
+            <span>MySQL</span><span>REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ramasowmiya560-ai/expense-tracker-api" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <h3>Portfolio Website</h3>
+          </div>
+          <p>
+            This site &mdash; a responsive personal portfolio built to showcase projects and
+            technical skills with a clean, mobile-first layout.
+          </p>
+          <div class="tech-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ramasowmiya560-ai/MyPortfolio" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View GitHub</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Education</h2>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>B.E. Electronics and Communication Engineering</h3>
+            <p class="timeline-meta">Kings Engineering College &middot; 2022 &ndash; 2026</p>
+            <p>CGPA: 8.0</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Higher Secondary Education</h3>
+            <p class="timeline-meta">St. John's Higher Secondary School &middot; 2021 &ndash; 2022</p>
+            <p>86.5%</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>SSLC</h3>
+            <p class="timeline-meta">St. James Matriculation School &middot; 2019 &ndash; 2020</p>
+            <p>99.2%</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- EXPERIENCE / CERTIFICATION -->
+    <section id="experience" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Experience &amp; Certification</h2>
+      </div>
+
+      <div class="exp-grid">
+        <div class="exp-card">
+          <h3>Java and Web Development Intern</h3>
+          <p class="exp-meta">BookWormz &middot; AICTE Approved</p>
+        </div>
+        <div class="exp-card">
+          <h3>Java Full Stack</h3>
+          <p class="exp-meta">Certification &middot; Tech-Stack Institute</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRENT LEARNING -->
+    <section id="learning" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Currently Learning</h2>
+      </div>
+
+      <div class="learning-card">
+        <h3>PHP Frameworks <span class="chip chip-practicing">In progress</span></h3>
+        <p>Currently expanding my backend and web development knowledge by learning PHP frameworks.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <div class="section-header">
+        <span class="section-mark"></span>
+        <h2>Contact</h2>
+      </div>
+
+      <div class="contact-container">
+        <a href="mailto:ramasowmiya560@gmail.com" class="contact-card">
+          <h3>Email</h3>
+          <p>ramasowmiya560@gmail.com</p>
+        </a>
+
+        <a href="tel:+917604856790" class="contact-card">
+          <h3>Phone</h3>
+          <p>+91 76048 56790</p>
+        </a>
+
+        <div class="contact-card contact-card-static">
+          <h3>Location</h3>
+          <p>Chennai, Tamil Nadu, India</p>
+        </div>
+
+        <a href="https://github.com/ramasowmiya560-ai" target="_blank" rel="noopener" class="contact-card">
+          <h3>GitHub</h3>
+          <p>ramasowmiya560-ai</p>
+        </a>
+
+        <a href="https://www.linkedin.com/in/ramasowmiya-p-5539a2335" target="_blank" rel="noopener" class="contact-card">
+          <h3>LinkedIn</h3>
+          <p>Connect with me</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Rama Sowmiya</p>
+  </footer>
+
+  <div class="light-sweep" aria-hidden="true"></div>
+
+  <script src="./main.js"></script>
 </body>
-
 </html>
